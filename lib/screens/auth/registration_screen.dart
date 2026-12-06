@@ -91,7 +91,7 @@ class _RegistrationScreenState extends State<RegistrationScreen> {
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
             Text(
-              'Join AU Fix 🚀',
+              'Join ResolveX 🚀',
               style: TextStyle(
                 fontSize: 24, 
                 fontWeight: FontWeight.w900, 

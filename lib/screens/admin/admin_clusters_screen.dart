@@ -158,7 +158,7 @@ class _AdminClustersScreenState extends State<AdminClustersScreen> {
                         ),
                         const SizedBox(height: 4),
                         Text(
-                          'AU Fix automatically groups unresolved complaints with matching Category, Building, Floor, and Room into unified clusters. No manual action is required.',
+                          'ResolveX automatically groups unresolved complaints with matching Category, Building, Floor, and Room into unified clusters. No manual action is required.',
                           style: TextStyle(
                             color: Colors.blue.shade800,
                             fontSize: 13,

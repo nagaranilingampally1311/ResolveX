@@ -90,12 +90,12 @@ BEGIN
         BLOCK "040904e4"
         BEGIN
             VALUE "CompanyName", "com.example" "\0"
-            VALUE "FileDescription", "au_fix" "\0"
+            VALUE "FileDescription", "resolvex" "\0"
             VALUE "FileVersion", VERSION_AS_STRING "\0"
-            VALUE "InternalName", "au_fix" "\0"
+            VALUE "InternalName", "resolvex" "\0"
             VALUE "LegalCopyright", "Copyright (C) 2026 com.example. All rights reserved." "\0"
-            VALUE "OriginalFilename", "au_fix.exe" "\0"
-            VALUE "ProductName", "au_fix" "\0"
+            VALUE "OriginalFilename", "resolvex.exe" "\0"
+            VALUE "ProductName", "resolvex" "\0"
             VALUE "ProductVersion", VERSION_AS_STRING "\0"
         END
     END

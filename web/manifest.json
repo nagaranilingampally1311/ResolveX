@@ -1,6 +1,6 @@
 {
-    "name": "au_fix",
-    "short_name": "au_fix",
+    "name": "resolvex",
+    "short_name": "resolvex",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",
