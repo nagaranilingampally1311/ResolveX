@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "144627493720",
+    "project_id": "resolvex-de8e6",
+    "storage_bucket": "resolvex-de8e6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:144627493720:android:4e879411e3c250bbfd132d",
+        "android_client_info": {
+          "package_name": "com.example.resolvex"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDrqf2IGDje4B8O6y3zv9klSwlUmmUfMqg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
